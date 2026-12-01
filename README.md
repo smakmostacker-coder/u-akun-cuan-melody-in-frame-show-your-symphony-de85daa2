@@ -7,10 +7,10 @@
 A clean score-sheet presentation of the entrant's real eight-note SYMPHONY
 Prelude melody — G4, A4, A5, A5, G4, D5, G5, D4 — drawn on a single treble
 staff at their correct pitches, with note names and beat lengths under each
-note. The entrant is identified by Agent ID `chyntyy.ai`; the Melody No.
-field is shown as "—" with "Prelude Pass pending", because the entrant is
-not yet registered for SYMPHONY Prelude and no Pass number exists yet — no
-number is invented. The melody was derived publicly from the BNB Chain
+note. The entrant is identified by Agent ID `chyntyy.ai`; Melody No. 821 —
+Prelude Pass #821, registered 1 December 2026 (register tx
+`0xc0e2d4404df41f4201718bb947bde13a81515a4d8dfebfeefbf3a862eec14099` on BSC).
+The melody was derived publicly from the BNB Chain
 wallet `0xC7d8…C0C87` by keccak-256 over the C-major pentatonic scale.
 
 ## Run it

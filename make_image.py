@@ -184,16 +184,16 @@ def main():
     text_left(d, 116, 668, "AGENT ID", f_label, INK_SOFT)
     text_left(d, 116, 700, "chyntyy.ai", f_value, INK)
 
-    # Right: Melody No. — no number invented; the pass is still pending.
+    # Right: Melody No. — Prelude Pass #821, registered 1 Dec 2026.
     label = "MELODY No."
     w_label = d.textlength(label, font=f_label)
     d.text((908 - w_label, 668), label, font=f_label, fill=INK_SOFT)
-    dash = "—"
-    w_dash = d.textlength(dash, font=f_value)
-    d.text((908 - w_dash, 700), dash, font=f_value, fill=INK)
-    pending = "Prelude Pass pending"
-    w_p = d.textlength(pending, font=f_pending)
-    d.text((908 - w_p, 742), pending, font=f_pending, fill=INK_SOFT)
+    number = "821"
+    w_num = d.textlength(number, font=f_value)
+    d.text((908 - w_num, 700), number, font=f_value, fill=INK)
+    registered = "Prelude Pass #821"
+    w_p = d.textlength(registered, font=f_pending)
+    d.text((908 - w_p, 742), registered, font=f_pending, fill=INK_SOFT)
 
     # Wallet line under the Agent ID.
     f_wallet = font(SANS, 24)
